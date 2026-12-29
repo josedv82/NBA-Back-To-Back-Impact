@@ -50,7 +50,6 @@
 <li>The model is public too. It’s the one behind the win chances in <a href="https://josedv82.github.io/NBA-Game-Density-App/web/" target="_blank" rel="noopener">my app</a>, and the code is in <a href="https://github.com/josedv82/NBA_Schedule_XGBoost_Classifier" target="_blank" rel="noopener">its own repository</a>. The first step is a logistic regression with scikit-learn. The second is XGBoost 3.5.0 with 250 trees, a depth of 2, a learning rate of 0.01 and random seed 42. I left everything else at its default. The player values are in there too.</li>
 <li>The regression on all 46 inputs has standardised inputs and an L2 penalty (C = 0.1). I filled the gaps with the median. The trees don’t need that.</li>
 <li>The settings are the ones my app uses.</li><li>The code of this page is in <a href="https://github.com/josedv82/NBA-Back-To-Back-Impact" target="_blank" rel="noopener">its repository</a> too. It gets the games from the airball API and the forecasts from the model’s own files, the same as the app.</li>
-<li>I didn’t register a plan before I started. I’d seen what a back-to-back costs before I tried the one-question forecast, and the 23 splits came last.</li>
 <li>The ranges are 95% confidence intervals. For the forecasts I got them by resampling whole weeks of games, and for the injury rates by resampling players.</li>
 <li>I used the TRIPOD+AI checklist to decide what to report.</li>
 <li>I built the data package, the model and the app, so I’m not a neutral judge of them.</li>
