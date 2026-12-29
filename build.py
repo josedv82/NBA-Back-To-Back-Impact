@@ -180,7 +180,10 @@ def main():
     os.makedirs(OUT)
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(page(n, story))
-    shutil.copy(os.path.join(HERE, "page", "share.jpg"), OUT)
+    # A phone upload can land as share.JPG; the site file is share.jpg either way.
+    share = next(os.path.join(HERE, "page", name) for name in ("share.jpg", "share.JPG")
+                 if os.path.exists(os.path.join(HERE, "page", name)))
+    shutil.copy(share, os.path.join(OUT, "share.jpg"))
     import team_pages
     team_pages.write(n, story["names"], OUT, SITE, word, pictures="--no-pictures" not in sys.argv)
     with open(made, "w") as fh:
