@@ -5,7 +5,7 @@ game. Was it tired legs?
 
 **[Read it here](https://josedv82.github.io/NBA-Back-To-Back-Impact/)**
 
-<p><img src="images/screens.png" width="900" alt="Four screens of the story: the cover, nine seasons of back-to-backs, the cost season by season, and the forecast for the game" /></p>
+<p><img src="images/screens.PNG" width="900" alt="Four screens of the story: the cover, nine seasons of back-to-backs, the cost season by season, and the forecast for the game" /></p>
 
 A back-to-back costs a team about two and a half points. The page shows where that number
 comes from, how sure I am of it, and what it looks like for your team.
