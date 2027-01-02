@@ -3,7 +3,7 @@
 <a href="https://josedv82.github.io/NBA-Back-To-Back-Impact/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.png" />
-    <img src="images/banner-light.png" width="100%" alt="Was it tired legs? Next to it, a deflated basketball made of dots. Each dot is a game, and the blue ones are back-to-backs." />
+    <img src="images/banner-light.png" width="100%" alt="What is the impact of a Back-to-Back in the next game in the NBA? Next to it, a deflated basketball made of dots. Each dot is a game, and the blue ones are back-to-backs." />
   </picture>
 </a>
 
